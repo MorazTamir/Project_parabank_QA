@@ -1,0 +1,6 @@
+{
+  "base_url" : "https://parabank.parasoft.com/parabank/index.htm",
+  "user_name" : "Avatar",
+  "password": "Test123",
+  "browser": "Chrome"
+}
